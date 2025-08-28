@@ -1,0 +1,8 @@
+{
+    "name": "MainAgent",
+    "prompt_file": "prompt.md",
+    "return_type": "MainAgentResponse",
+    "inputs_description": "Conversational main agent with memory and Google Calendar capabilities.",
+    "tools": ["mem0_mcp_server", "google_calendar_mcp_server"],
+    "model": "gpt-5"
+}
